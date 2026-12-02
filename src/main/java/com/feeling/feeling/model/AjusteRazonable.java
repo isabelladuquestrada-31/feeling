@@ -13,7 +13,7 @@ import jakarta.persistence.Table;
  * Un ajuste razonable que el estudiante pide para una solicitud.
  * Corresponde a la tabla "ajuste_razonable". Una solicitud puede tener varios.
  *
- * @author Yeymi
+ * @author Yeymi Cuellar
  */
 @Entity
 @Table(name = "ajuste_razonable")

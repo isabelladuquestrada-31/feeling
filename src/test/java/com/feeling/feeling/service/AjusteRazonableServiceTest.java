@@ -1,3 +1,11 @@
+/**
+ * Pruebas unitarias del servicio de ajustes razonables.
+ * Verifica que los ajustes de tipo OTRO requieran una descripción
+ * y que los ajustes que no necesitan detalles puedan validarse correctamente.
+ *
+ * @author Yeymi Tatiana Cuéllar Montes
+ */
+
 package com.feeling.feeling.service;
 
 import com.feeling.feeling.model.TipoAjuste;
