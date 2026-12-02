@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * Consulta y guarda los ajustes razonables.
  *
- * @author Yeymi
+ * @author Yeymi Cuéllar
  */
 public interface IAjusteRazonableRepository extends JpaRepository<AjusteRazonable, Integer> {
 

@@ -1,3 +1,12 @@
+/**
+ * Pruebas unitarias del servicio de calificaciones.
+ * Verifica el registro de calificaciones válidas y el manejo de errores
+ * cuando la solicitud no existe, no está realizada, ya fue calificada,
+ * pertenece a otro estudiante o la puntuación o el comentario no son válidos.
+ *
+ * @author Yeymi  Cuéllar
+ */
+
 package com.feeling.feeling.service;
 
 import com.feeling.feeling.model.Calificacion;

@@ -38,6 +38,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * Pruebas de "Calificar" en Mis acompañamientos (RF-16, SCRUM-101).
  * Usa el servicio real de calificaciones con los repositorios simulados.
+ * @author Daniel Blandón
  */
 class CalificacionControllerTest {
 
